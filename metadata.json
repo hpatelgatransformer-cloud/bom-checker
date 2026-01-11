@@ -1,0 +1,5 @@
+{
+  "name": "FINAL BOM CHKK",
+  "description": "A tool to extract specific engineering data from PDF sheets (21, 21A-F) and compare against Excel datasets.",
+  "requestFramePermissions": []
+}

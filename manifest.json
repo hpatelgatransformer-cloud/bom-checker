@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "DocuCompare AI",
+  "version": "1.0.0",
+  "description": "A tool to extract specific engineering data from PDF sheets and compare against Excel datasets.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "DocuCompare AI"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval' https://cdn.tailwindcss.com; object-src 'self'"
+  }
+}
